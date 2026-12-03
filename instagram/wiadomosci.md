@@ -10,11 +10,36 @@ Fakty o firmie użyte w tekstach pochodzą ze strony benon.com.pl: firma od 2000
 
 ---
 
+## 0. Wizytówka: uniwersalny DM do wszystkich (kopiujesz i wysyłasz sam)
+
+Pierwsze zdanie od razu mówi, po co piszemy, żeby adresat doczytał do końca zamiast skasować wiadomość po pierwszej linijce. Reszta to krótka wizytówka firmy i zaproszenie do kontaktu. Nie wymaga żadnych podmian.
+
+**Wersja pełna (Instagram, Messenger, mail):**
+```
+Dzień dobry, chcielibyśmy się Państwu polecić.
+
+Jesteśmy firmą Benon Posadzki Przemysłowe ze Skierniewic. Od 2000 roku wykonujemy posadzki przemysłowe: w halach, przechowalniach owoców i warzyw, chłodniach i na placach manewrowych. Od 2009 roku robimy też betonowe nawierzchnie i stabilizacje podbudów na drogach szybkiego ruchu. Realizujemy powierzchnie od 100 do 100 000 m².
+
+Jeśli kiedykolwiek będą Państwo potrzebować wyceny albo konsultacji, chętnie pomożemy.
+Telefon: 781 555 519 | mbenon@o2.pl | www.benon.com.pl
+
+Dziękujemy za chwilę uwagi i życzymy dobrego dnia.
+```
+
+**Wersja krótka (gdy chcesz napisać szybciej):**
+```
+Dzień dobry, chcielibyśmy się Państwu polecić. Benon Posadzki Przemysłowe, Skierniewice: od 2000 roku wykonujemy posadzki w halach, chłodniach, przechowalniach owoców i na placach, od 100 do 100 000 m². W razie potrzeby wyceny lub konsultacji służymy pomocą: 781 555 519, www.benon.com.pl. Dziękujemy i pozdrawiamy.
+```
+
+**Opcjonalnie, tylko gdy widzisz coś konkretnego u adresata:** wstaw jedno zdanie po pierwszym, np. `Zauważyliśmy, że {np. rozbudowujecie zakład / otworzyliście nową halę}.` Nie jest obowiązkowe.
+
+---
+
 ## A. Sadownik / przechowalnia owoców (DM na Instagramie)
 
 **Wiadomość 1:**
 ```
-Dzień dobry, piszę z Benon, firmy z Skierniewic, która od 2000 roku robi posadzki przemysłowe. Widziałem, że {konkretny fakt: np. rozbudowujecie zakład / otworzyliście nową halę}. Duża część naszych realizacji to właśnie przechowalnie owoców i warzyw: sortownie, komory chłodnicze i place manewrowe. Jeśli planujecie posadzki albo plac, chętnie powiem, jak to robimy. Mogę zadzwonić albo odpisać tutaj.
+Dzień dobry, chcielibyśmy się Państwu polecić. Piszę z Benon, firmy ze Skierniewic, która od 2000 roku robi posadzki przemysłowe. Widziałem, że {konkretny fakt: np. rozbudowujecie zakład / otworzyliście nową halę}. Duża część naszych realizacji to właśnie przechowalnie owoców i warzyw: sortownie, komory chłodnicze i place manewrowe. Jeśli planujecie posadzki albo plac, chętnie powiem, jak to robimy. Mogę zadzwonić albo odpisać tutaj.
 ```
 
 **Follow-up po 5 do 7 dniach (jedna wiadomość, potem koniec):**
@@ -30,7 +55,7 @@ Dzień dobry, wracam tylko na chwilę. Jeśli temat posadzek w {nazwa obiektu} j
 ```
 Dzień dobry,
 
-nazywam się {imię}, reprezentuję firmę Benon Posadzki Przemysłowe ze Skierniewic. Robimy posadzki przemysłowe od 2000 roku, od 100 do 100 000 m², sporo w obiektach chłodniczych i przechowalniach.
+Chcielibyśmy się Państwu polecić. Nazywam się {imię} i reprezentuję firmę Benon Posadzki Przemysłowe ze Skierniewic. Robimy posadzki przemysłowe od 2000 roku, od 100 do 100 000 m², sporo w obiektach chłodniczych i przechowalniach.
 
 Zauważyłem, że {konkretny fakt: np. rozbudowujecie magazyny w Grodzisku Mazowieckim}. Jeśli w tym projekcie jest jeszcze otwarty zakres posadzek, chętnie przedstawię naszą ofertę.
 
