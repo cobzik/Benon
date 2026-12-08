@@ -79,6 +79,7 @@ Odstęp 2–3 dni między filmami.
 - Napisy i logo poza strefami przycisków TikToka i Instagrama.
 - Teksty: same fakty (metraże, czasy, technologia, lokalizacja), w opisach krótkie wyjaśnienia „Warto wiedzieć”.
 - Na końcu każdego filmu plansza: logo, „Jesteśmy na rynku od 2000 roku”, „Działamy na terenie całej Polski”, www.benon.com.pl, tel. 781 555 519.
+- Praca lokalna na Macu: patrz `PRACA_LOKALNA.md`.
 - Muzyka: sama spokojna melodia, własna, bez praw autorskich, więc można ją promować płatnie.
 
 ## Nowy film

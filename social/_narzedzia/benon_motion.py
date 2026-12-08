@@ -15,11 +15,11 @@ from PIL import Image, ImageDraw, ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(HERE))
-WORK = os.environ.get("BENON_WORK", "/tmp/benon_work")
+WORK = os.environ.get("BENON_WORK", os.path.join(__import__("tempfile").gettempdir(), "benon_work"))
 W, H, FPS, X = 1080, 1920, 30, 0.45
 SAFE_R = 880                     # tekst nie wchodzi pod przyciski po prawej
 YEL = (223, 255, 26); WHITE = (255, 255, 255); DARK = (15, 17, 20); GREY = (190, 195, 205)
-FD = "/usr/share/fonts/opentype/inter/"
+FD = os.path.join(HERE, "fonts") + os.sep      # czcionki Inter (licencja OFL) w repozytorium
 FB, FXB, FBo, FSB = FD + "Inter-Black.otf", FD + "Inter-ExtraBold.otf", FD + "Inter-Bold.otf", FD + "Inter-SemiBold.otf"
 GRADE = ("eq=contrast=1.06:saturation=1.10:gamma=0.99,"
          "colorbalance=rs=-0.02:bs=0.03:rh=0.03:bh=-0.02,"
