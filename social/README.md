@@ -10,6 +10,7 @@ Każda realizacja ma własny folder: film, okładkę, gotowe opisy z hashtagami 
 | 24.11.2026 | STP Mory: obiekt 220 m przed betonowaniem | `benon_stp-mory_220m.mp4` | 14 s | TikTok, Instagram, Facebook |
 | 08.12.2026 | Beton architektoniczny zewnętrzny (chodnik, taras) | `benon_beton-architektoniczny.mp4` | 15 s | TikTok, Instagram, Facebook |
 | 08.12.2026 | Magazyn wysokiego składowania: posadzka i ochrona regałów | `benon_magazyn.mp4` | 19 s | TikTok, Instagram, Facebook |
+| 05.12.2026 | Betonowanie dużej posadzki pompą, dylatacje Conecto | `benon_betonowanie-pompa.mp4` | 24 s | TikTok, Instagram, Facebook |
 
 ## Karuzele zdjęć (zwykłe posty, 1080×1350)
 
@@ -19,6 +20,7 @@ Każda realizacja ma własny folder: film, okładkę, gotowe opisy z hashtagami 
 | Sochaczew 400 m² | `2026-11-20_sochaczew_plyta-400m2/karuzela/` | 4 |
 | Beton architektoniczny | `2026-12-08_beton-architektoniczny/karuzela/` | 4 |
 | Magazyn wysokiego składowania | `2026-12-08_magazyn-wysokiego-skladowania/karuzela/` | 5 |
+| Betonowanie pompą, dylatacje Conecto | `2026-12-05_betonowanie-pompa-dylatacje/karuzela/` | 7 |
 
 Slajdy wgrywa się w kolejności 01, 02, 03… Ostatni slajd to zawsze plansza z danymi firmy.
 
@@ -48,6 +50,12 @@ social/
 │   ├── okladka_beton-architektoniczny.jpg
 │   ├── OPISY.md
 │   └── materialy/                         ← zdjęcia chodnika i tarasu
+├── 2026-12-05_betonowanie-pompa-dylatacje/
+│   ├── benon_betonowanie-pompa.mp4
+│   ├── okladka_betonowanie-pompa.jpg
+│   ├── karuzela/                          ← slajdy 01–07
+│   ├── OPISY.md
+│   └── materialy/                         ← 4 zdjęcia + nagranie
 ├── 2026-12-08_magazyn-wysokiego-skladowania/
 │   ├── benon_magazyn.mp4
 │   ├── okladka_magazyn.jpg
@@ -69,7 +77,7 @@ Odstęp 2–3 dni między filmami.
 
 - Logo Benon w lewym górnym rogu, żółte akcenty w kolorze kurtek firmowych.
 - Napisy i logo poza strefami przycisków TikToka i Instagrama.
-- Teksty: same fakty (metraże, czasy, technologia, lokalizacja).
+- Teksty: same fakty (metraże, czasy, technologia, lokalizacja), w opisach krótkie wyjaśnienia „Warto wiedzieć”.
 - Na końcu każdego filmu plansza: logo, „Jesteśmy na rynku od 2000 roku”, „Działamy na terenie całej Polski”, www.benon.com.pl, tel. 781 555 519.
 - Muzyka: sama spokojna melodia, własna, bez praw autorskich, więc można ją promować płatnie.
 

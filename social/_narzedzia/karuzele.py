@@ -106,6 +106,7 @@ def end_slide(k, n):
 def P(folder, *a): return os.path.join(S, folder, *a)
 SOCH = "2026-11-20_sochaczew_plyta-400m2"; M45 = "2026-11-24_stp-mory_posadzki-45000m2"; M220 = "2026-11-24_stp-mory_hala-220m"
 BARCH = "2026-12-08_beton-architektoniczny"; MAG = "2026-12-08_magazyn-wysokiego-skladowania"
+POMPA = "2026-12-05_betonowanie-pompa-dylatacje"
 
 def karuzele():
     mov = P(SOCH, "materialy", "nagranie_plac.mov")
@@ -132,6 +133,14 @@ def karuzele():
         (P(MAG, "materialy", "hala_regaly.jpg"), "RÓWNOŚĆ POSADZKI", ["Bardzo wysoka", "dokładność"], ["dopasowana do wózków wysokiego składowania", "nierówności posadzki przenoszą się na maszt"], 1.25, (0.58, 0.66)),
         (P(MAG, "materialy", "odbojnica.jpg"), "OCHRONA REGAŁÓW", ["Odbojnica", "z drewnianych belek"], ["zabezpiecza regały przed uderzeniami wózków"], 1.0, (0.5, 0.5)),
         (P(MAG, "materialy", "odbojnica_detal.jpg"), "DETAL", ["Tanio", "i skutecznie"], ["belki osadzone w stalowych słupkach", "kotwionych do posadzki"], 1.0, (0.5, 0.5)),
+    ]),
+    "betonowanie-pompa": (POMPA, [
+        (P(POMPA, "materialy", "pompa_folia.jpg"), "BETONOWANIE DUŻEJ POWIERZCHNI", ["Posadzka", "z pompy"], ["realizacja Benon"], 1.0, (0.45, 0.6)),
+        (P(POMPA, "materialy", "hala_wysiegnik.jpg"), "POMPA DO BETONU", ["Wysięgnik", "nad całą halą"], ["beton trafia w każde miejsce", "bez wjeżdżania betonowozem na pole"], 1.0, (0.55, 0.5)),
+        (P(POMPA, "materialy", "hala_wysiegnik.jpg"), "DYLATACJE · CZYM SĄ", ["Celowe przerwy", "w posadzce"], ["beton kurczy się i pracuje,", "dylatacja zapobiega przypadkowym pęknięciom"], 1.15, (0.32, 0.72)),
+        (P(POMPA, "materialy", "hala_wysiegnik.jpg"), "PROFILE DYLATACYJNE CONECTO", ["Chronią", "krawędzie pól"], ["stalowe profile osadzone przed betonowaniem", "dyble przenoszą obciążenia między polami"], 1.35, (0.25, 0.78)),
+        (P(POMPA, "materialy", "pompa_betonowoz.jpg"), "LOGISTYKA", ["Pompa", "i betonowozy"], ["beton dostarczany prosto do pompy"], 1.0, (0.55, 0.55)),
+        (P(POMPA, "materialy", "hangar_zewnatrz.jpg"), "OBIEKT", ["Hala o dużej", "powierzchni"], ["posadzka wykonana przez Benon"], 1.0, (0.62, 0.55)),
     ]),
     }
 

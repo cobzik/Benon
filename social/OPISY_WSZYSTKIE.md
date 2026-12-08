@@ -14,6 +14,10 @@ Stacja Techniczno-Postojowa Mory, metro warszawskie.
 ▪️ beton C25/30 z włóknami kopolimerowymi Bautech
 ▪️ system utwardzenia powierzchniowego Bautech wraz z projektem wykonawczym
 
+Warto wiedzieć:
+🔹 DST (ang. dry shake topping) to posypka utwardzająca wcierana w świeży beton. Tworzy twardą warstwę wierzchnią, odporną na ścieranie.
+🔹 Włókna kopolimerowe to zbrojenie rozproszone w całej objętości betonu. Ograniczają rysy skurczowe.
+
 Jesteśmy na rynku od 2000 roku. Działamy na terenie całej Polski.
 📞 781 555 519 | 🌐 www.benon.com.pl
 
@@ -54,6 +58,9 @@ STP Mory, metro warszawskie: jeden z obiektów tuż przed betonowaniem.
 ▪️ betonowanie pompą z rurociągiem, z jednego ustawienia
 ▪️ czas betonowania: 12 godzin ciągłej pracy
 
+Warto wiedzieć:
+🔹 Rurociąg rozprowadza beton od pompy na dużą odległość, dlatego cały obiekt można betonować z jednego ustawienia pompy.
+
 Jesteśmy na rynku od 2000 roku. Działamy na terenie całej Polski.
 📞 781 555 519 | 🌐 www.benon.com.pl
 
@@ -77,6 +84,10 @@ Płyta fundamentowa z funkcją posadzki pod halę 400 m².
 ▪️ zacieranie mechaniczne na gładko: 15–20 godzin
 ▪️ lokalizacja: okolice Sochaczewa
 ▪️ beton: Atrans
+
+Warto wiedzieć:
+🔹 Płyta fundamentowa z funkcją posadzki to jedna płyta, która jest jednocześnie fundamentem i gotową posadzką hali, bez osobnej warstwy wykończeniowej.
+🔹 Zacieranie mechaniczne zaczyna się, gdy beton zwiąże na tyle, by udźwignąć zacieraczkę. Maszyna wygładza i zagęszcza powierzchnię.
 
 Jesteśmy na rynku od 2000 roku. Działamy na terenie całej Polski.
 📞 781 555 519 | 🌐 www.benon.com.pl
@@ -114,6 +125,10 @@ Beton architektoniczny zamiast kostki betonowej i granitowej.
 ▪️ jeden kolor i jedna faktura na całej nawierzchni
 ▪️ dylatacje i odwodnienie liniowe zaplanowane razem z nawierzchnią
 
+Warto wiedzieć:
+🔹 W betonie architektonicznym sama powierzchnia betonu jest wykończeniem, bez kostki i płytek.
+🔹 Odwodnienie liniowe to korytko z rusztem, które zbiera wodę z całej szerokości nawierzchni.
+
 Jesteśmy na rynku od 2000 roku. Działamy na terenie całej Polski.
 📞 781 555 519 | 🌐 www.benon.com.pl
 
@@ -132,6 +147,10 @@ Chodnik i taras z betonu architektonicznego: alternatywa dla kostki betonowej i 
 ▪️ nawierzchnia wylewana na miejscu, bez fug między kostkami
 ▪️ jeden kolor i jedna faktura
 ▪️ dylatacje i odwodnienie liniowe zaplanowane razem z nawierzchnią
+
+Warto wiedzieć:
+🔹 W betonie architektonicznym sama powierzchnia betonu jest wykończeniem, bez kostki i płytek.
+🔹 Odwodnienie liniowe to korytko z rusztem, które zbiera wodę z całej szerokości nawierzchni.
 
 Jesteśmy na rynku od 2000 roku. Działamy na terenie całej Polski.
 📞 781 555 519 | 🌐 www.benon.com.pl
@@ -175,6 +194,49 @@ Jesteśmy na rynku od 2000 roku. Działamy na terenie całej Polski.
 📞 781 555 519 | 🌐 www.benon.com.pl
 
 #posadzkiprzemyslowe #magazyn #magazynwysokiegoskladowania #regaly #rownoscposadzki #intralogistyka #benon
+
+==================================================
+6. BETONOWANIE DUŻEJ POWIERZCHNI POMPĄ, DYLATACJE CONECTO
+==================================================
+
+--- ROLKA: Instagram / Facebook (benon_betonowanie-pompa.mp4) ---
+
+Betonowanie dużej powierzchni posadzki z użyciem pompy do betonu.
+
+▪️ Wysięgnik pompy sięga nad całą halę, więc beton trafia w każde miejsce bez wjeżdżania betonowozem na przygotowane pole.
+▪️ Posadzka podzielona na pola dylatacyjne profilami Conecto.
+
+Warto wiedzieć:
+🔹 Dylatacja to celowa przerwa w posadzce. Beton kurczy się podczas wiązania i pracuje pod obciążeniem, a dylatacja pozwala mu na to bez przypadkowych pęknięć.
+🔹 Profil dylatacyjny to stalowy profil osadzany przed betonowaniem. Wyznacza krawędzie pól, chroni je przed wykruszaniem pod kołami wózków, a dyble przenoszą obciążenia między sąsiednimi polami.
+
+Jesteśmy na rynku od 2000 roku. Działamy na terenie całej Polski.
+📞 781 555 519 | 🌐 www.benon.com.pl
+
+#posadzkiprzemyslowe #betonowanie #pompadobetonu #dylatacja #profiledylatacyjne #conecto #posadzkabetonowa #hala #benon
+
+--- ROLKA: TikTok ---
+
+Betonowanie dużej posadzki pompą. Pola dylatacyjne wyznaczone stalowymi profilami Conecto: chronią krawędzie pól, a dyble przenoszą obciążenia między polami. 📞 781 555 519 | www.benon.com.pl
+
+#posadzkiprzemyslowe #betonowanie #pompadobetonu #dylatacja #beton #budowa #benon
+
+--- KARUZELA: Instagram / Facebook (betonowanie-pompa, 7 slajdów) ---
+
+Betonowanie dużej posadzki pompą: jak dzielimy posadzkę na pola.
+
+▪️ pompa z wysięgnikiem podaje beton w każde miejsce hali
+▪️ betonowozy dostarczają beton prosto do pompy
+▪️ pola dylatacyjne wyznaczone stalowymi profilami Conecto
+
+Warto wiedzieć:
+🔹 Dylatacja to celowa przerwa w posadzce, dzięki której beton może się kurczyć i pracować bez przypadkowych pęknięć.
+🔹 Profil dylatacyjny chroni krawędzie pól przed wykruszaniem, a dyble przenoszą obciążenia z jednego pola na drugie, np. gdy przejeżdża wózek.
+
+Jesteśmy na rynku od 2000 roku. Działamy na terenie całej Polski.
+📞 781 555 519 | 🌐 www.benon.com.pl
+
+#posadzkiprzemyslowe #betonowanie #pompadobetonu #dylatacja #profiledylatacyjne #conecto #posadzkabetonowa #benon
 
 ==================================================
 UWAGI
