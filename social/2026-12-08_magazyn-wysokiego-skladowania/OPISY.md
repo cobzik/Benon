@@ -1,8 +1,10 @@
 # Magazyn wysokiego składowania – opisy do publikacji
 
+Film: `benon_magazyn.mp4` (19 s, 1080×1920, TikTok / Reels)
+Okładka: `okladka_magazyn.jpg`
 Karuzela: `karuzela/01.jpg` … `05.jpg` (1080×1350, Instagram / Facebook)
 
-## Instagram / Facebook (post z karuzelą)
+## Instagram / Facebook (Reels i post z karuzelą)
 
 Posadzka w magazynie wysokiego składowania.
 
@@ -18,3 +20,9 @@ Jesteśmy na rynku od 2000 roku. Działamy na terenie całej Polski.
 📞 781 555 519 | 🌐 www.benon.com.pl
 
 #posadzkiprzemyslowe #magazyn #magazynwysokiegoskladowania #regaly #logistyka #posadzka #rownoscposadzki #intralogistyka #hala #benon
+
+## TikTok
+
+Posadzka w magazynie wysokiego składowania: bardzo wysoka równość pod wózki i regały. Ochrona regałów: drewniane belki w stalowych słupkach kotwionych do posadzki. 📞 781 555 519 | www.benon.com.pl
+
+#posadzkiprzemyslowe #magazyn #regaly #logistyka #wozkiwidlowe #benon

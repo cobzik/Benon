@@ -9,6 +9,7 @@ Każda realizacja ma własny folder: film, okładkę, gotowe opisy z hashtagami 
 | 24.11.2026 | STP Mory: 45 000 m² posadzek DST dla metra | `benon_stp-mory_45000m2.mp4` | 17 s | TikTok, Instagram, Facebook |
 | 24.11.2026 | STP Mory: obiekt 220 m przed betonowaniem | `benon_stp-mory_220m.mp4` | 14 s | TikTok, Instagram, Facebook |
 | 08.12.2026 | Beton architektoniczny zewnętrzny (chodnik, taras) | `benon_beton-architektoniczny.mp4` | 15 s | TikTok, Instagram, Facebook |
+| 08.12.2026 | Magazyn wysokiego składowania: posadzka i ochrona regałów | `benon_magazyn.mp4` | 19 s | TikTok, Instagram, Facebook |
 
 ## Karuzele zdjęć (zwykłe posty, 1080×1350)
 
@@ -47,6 +48,8 @@ social/
 │   ├── OPISY.md
 │   └── materialy/                         ← zdjęcia chodnika i tarasu
 ├── 2026-12-08_magazyn-wysokiego-skladowania/
+│   ├── benon_magazyn.mp4
+│   ├── okladka_magazyn.jpg
 │   ├── karuzela/                          ← slajdy 01–05
 │   ├── OPISY.md
 │   └── materialy/                         ← zdjęcia hali i odbojnicy
