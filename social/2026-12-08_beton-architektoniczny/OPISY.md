@@ -22,3 +22,7 @@ Jesteśmy na rynku od 2000 roku. Działamy na terenie całej Polski.
 Beton architektoniczny zamiast kostki: chodniki i tarasy wylewane na miejscu, jednolita powierzchnia bez fug. 📞 781 555 519 | www.benon.com.pl
 
 #betonarchitektoniczny #taras #chodnik #ogrod #budowadomu #benon
+
+## Karuzela (zwykły post)
+
+Slajdy: `karuzela/` (1080×1350). Opis: ten sam co do filmu na Instagram / Facebook.

@@ -38,3 +38,7 @@ Płyta fundamentowa z funkcją posadzki pod halę 400 m². Betonowanie 2 h, zaci
 www.benon.com.pl
 
 #posadzkiprzemyslowe #plytafundamentowa #posadzka #beton #budowa #hala #budowlanka
+
+## Karuzela (zwykły post)
+
+Slajdy: `karuzela/` (1080×1350). Opis: ten sam co do filmu na Instagram / Facebook.

@@ -43,3 +43,9 @@ www.benon.com.pl
 ### Przed publikacją
 - Sprawdzić, czy inwestor lub generalny wykonawca zgadza się na publikację zdjęć z obiektu.
 - Można oznaczyć firmę Bautech.
+
+## Karuzela (zwykły post)
+
+Slajdy: `karuzela/` (1080×1350). Opis: ten sam co do filmu na Instagram / Facebook.
+
+Karuzela w `karuzela/` obejmuje też obiekt 220 m (slajd 5) – jeden post o całej realizacji STP Mory.
