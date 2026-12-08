@@ -25,8 +25,7 @@ Posadzki w halach obsługi taboru metra, 2024–2026.
 ▪️ powierzchnia: 45 000 m²
 ▪️ technologia: DST (posadzka utwardzana powierzchniowo)
 ▪️ beton: C25/30 z włóknami kopolimerowymi Bautech
-▪️ system utwardzenia powierzchniowego Bautech
-▪️ projekt wykonawczy w zakresie wykonawcy
+▪️ system utwardzenia powierzchniowego Bautech wraz z projektem wykonawczym
 
 Jesteśmy na rynku od 2000 roku. Działamy na terenie całej Polski.
 📞 781 555 519 | 🌐 www.benon.com.pl

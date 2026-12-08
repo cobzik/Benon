@@ -27,6 +27,7 @@ Slajdy wgrywa się w kolejności 01, 02, 03… Ostatni slajd to zawsze plansza z
 ```
 social/
 ├── README.md                              ← ten spis
+├── OPISY_WSZYSTKIE.md                     ← wszystkie opisy w jednym miejscu
 ├── 2026-11-20_sochaczew_plyta-400m2/
 │   ├── benon_sochaczew_400m2.mp4          ← film (TikTok / Reels)
 │   ├── okladka_sochaczew_400m2.jpg        ← okładka
