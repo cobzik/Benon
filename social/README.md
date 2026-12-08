@@ -8,6 +8,7 @@ Każda realizacja ma własny folder: film, okładkę, gotowe opisy z hashtagami 
 | 20.11.2026 | Płyta fundamentowa 400 m², okolice Sochaczewa | `benon_sochaczew_400m2.mp4` | 23 s | TikTok, Instagram, Facebook |
 | 24.11.2026 | STP Mory: 45 000 m² posadzek DST dla metra | `benon_stp-mory_45000m2.mp4` | 17 s | TikTok, Instagram, Facebook |
 | 24.11.2026 | STP Mory: obiekt 220 m przed betonowaniem | `benon_stp-mory_220m.mp4` | 14 s | TikTok, Instagram, Facebook |
+| 08.12.2026 | Beton architektoniczny zewnętrzny (chodnik, taras) | `benon_beton-architektoniczny.mp4` | 15 s | TikTok, Instagram, Facebook |
 
 ## Struktura
 
@@ -29,6 +30,11 @@ social/
 │   ├── okladka_stp-mory_220m.jpg
 │   ├── OPISY.md
 │   └── materialy/                         ← zdjęcie hali przed betonowaniem
+├── 2026-12-08_beton-architektoniczny/
+│   ├── benon_beton-architektoniczny.mp4
+│   ├── okladka_beton-architektoniczny.jpg
+│   ├── OPISY.md
+│   └── materialy/                         ← zdjęcia chodnika i tarasu
 └── _narzedzia/                            ← silnik montażu (dla Claude / technicznie)
 ```
 
